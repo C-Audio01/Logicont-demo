@@ -5,6 +5,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
@@ -12,6 +14,9 @@ import app.mydsp.R
 
 /** The two bases: a white base and a true-black base. */
 enum class Base { LIGHT, DARK }
+
+/** Lets any composable know which base is active. */
+val LocalBase = staticCompositionLocalOf { Base.DARK }
 
 /** One accent color, with a tone tuned for each base so text stays readable. */
 data class Accent(
@@ -103,5 +108,7 @@ fun AppTheme(base: Base, accent: Accent, content: @Composable () -> Unit) {
         )
     }
 
-    MaterialTheme(colorScheme = scheme, content = content)
+    MaterialTheme(colorScheme = scheme) {
+        CompositionLocalProvider(LocalBase provides base, content = content)
+    }
 }

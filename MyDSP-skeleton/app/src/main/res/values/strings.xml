@@ -2,34 +2,78 @@
 <resources>
     <string name="app_name">MyDSP</string>
 
-    <string name="tab_eq">Equalizer</string>
-    <string name="tab_design">Design</string>
-
-    <string name="demo_notice">Demo only: no audio effect yet. This screen is for checking layout and colors.</string>
-    <string name="lock_controls">Lock controls</string>
-    <string name="lock_hint">Nothing can be changed while this is on</string>
-    <string name="bypass">Turn effect off temporarily</string>
-
-    <string name="presets">Presets</string>
-    <string name="preset_flat">Flat</string>
-    <string name="preset_bass">Bass boost</string>
-    <string name="preset_vocal">Vocal boost</string>
-    <string name="applied_preset">Applied “%1$s”</string>
+    <string name="tab_eq">EQ</string>
+    <string name="tab_effects">Effects</string>
+    <string name="tab_settings">Settings</string>
 
     <string name="undo">Undo</string>
-    <string name="reset">Reset</string>
-    <string name="reset_done">Reset to flat</string>
-    <string name="reset_confirm_title">Reset all bands?</string>
-    <string name="reset_confirm_body">Every band returns to 0 dB. You can undo right after.</string>
     <string name="cancel">Cancel</string>
-    <string name="do_reset">Reset</string>
+    <string name="lock_controls">Lock controls</string>
+
+    <string name="eq_on">EQ</string>
+    <string name="eq_summary">%1$d filters · preamp %2$s dB</string>
+    <string name="eq_profile_empty_title">No EQ loaded yet</string>
+    <string name="eq_demo_note">Preview only: the curve is calculated, but no sound is changed yet.</string>
+
+    <string name="eq_import_title">Import</string>
+    <string name="eq_import_hint">Squiglink, PEQdb and AutoEq profiles work (Equalizer APO text format).</string>
+    <string name="eq_import_paste">Paste text</string>
+    <string name="eq_import_file">Open file</string>
+    <string name="eq_import_dialog_title">Paste EQ text</string>
+    <string name="eq_import_dialog_hint">Example: Filter 1: ON PK Fc 105 Hz Gain 2.8 dB Q 0.70</string>
+    <string name="eq_import_paste_clip">Paste from clipboard</string>
+    <string name="eq_import_do">Import</string>
+    <string name="eq_import_ok">Imported %1$d filters</string>
+    <string name="eq_import_ok_skipped">Imported %1$d filters, skipped %2$d unsupported lines</string>
+    <string name="eq_import_fail">No filters found. Check the text format.</string>
+    <string name="eq_file_fail">Could not read the file</string>
+
+    <string name="eq_manual_title">Manual adjustment</string>
+    <string name="eq_filters_count">%1$d filters</string>
+    <string name="expand">Show</string>
+    <string name="collapse">Hide</string>
+    <string name="eq_preamp">Preamp</string>
+    <string name="eq_add_filter">Add filter</string>
+    <string name="eq_clear_all">Delete all</string>
+    <string name="eq_edit">Edit</string>
+    <string name="eq_save">Save</string>
+    <string name="eq_delete_filter">Delete this filter</string>
+    <string name="eq_filter_deleted">Filter deleted</string>
+    <string name="eq_cleared">All filters deleted</string>
+    <string name="eq_clear_confirm_title">Delete all filters?</string>
+    <string name="eq_clear_confirm_body">You can undo right after.</string>
+    <string name="eq_filter_peak">Peak</string>
+    <string name="eq_filter_low_shelf">Low shelf</string>
+    <string name="eq_filter_high_shelf">High shelf</string>
+    <string name="eq_field_freq">Frequency (Hz)</string>
+    <string name="eq_field_gain">Gain (dB)</string>
+    <string name="eq_field_q">Q</string>
+
+    <string name="effects_note">Effects will be added here in a later step. These are the planned categories.</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="cat_basics">Basics</string>
+    <string name="cat_dynamics">Dynamics</string>
+    <string name="cat_eq">Equalizers</string>
+    <string name="cat_delay">Delay</string>
+    <string name="cat_reverb">Reverb</string>
+    <string name="cat_modulation">Modulation</string>
+    <string name="cat_saturation">Saturation</string>
+    <string name="cat_spatial">Spatial</string>
+    <string name="cat_resonator">Resonator</string>
+    <string name="cat_restoration">Restoration</string>
+    <string name="cat_lofi">Lo-Fi</string>
+    <string name="cat_analyzer">Analyzers</string>
+    <string name="cat_control">Control</string>
+    <string name="cat_others">Others</string>
 
     <string name="theme_base">Base</string>
     <string name="base_white">White</string>
     <string name="base_black">Black</string>
     <string name="accent_color">Accent color</string>
-    <string name="preview">Preview</string>
+    <string name="settings_language">Language</string>
     <string name="language_note">The app language follows your device language. On Android 13 or later you can also set it per app in system settings.</string>
+    <string name="settings_about">About</string>
+    <string name="about_version">Version %1$s</string>
 
     <string name="color_blue">Blue</string>
     <string name="color_teal">Teal</string>

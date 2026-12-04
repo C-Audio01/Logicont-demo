@@ -2,34 +2,78 @@
 <resources>
     <string name="app_name">MyDSP</string>
 
-    <string name="tab_eq">イコライザ</string>
-    <string name="tab_design">デザイン</string>
-
-    <string name="demo_notice">デモ表示です。まだ音には効きません。画面の配置と色を確認するためのものです。</string>
-    <string name="lock_controls">誤操作ロック</string>
-    <string name="lock_hint">オンの間は何も変更できません</string>
-    <string name="bypass">エフェクトを一時的にオフ</string>
-
-    <string name="presets">プリセット</string>
-    <string name="preset_flat">フラット</string>
-    <string name="preset_bass">低音を強く</string>
-    <string name="preset_vocal">ボーカルを強く</string>
-    <string name="applied_preset">「%1$s」を適用しました</string>
+    <string name="tab_eq">EQ</string>
+    <string name="tab_effects">エフェクト</string>
+    <string name="tab_settings">設定</string>
 
     <string name="undo">元に戻す</string>
-    <string name="reset">リセット</string>
-    <string name="reset_done">フラットに戻しました</string>
-    <string name="reset_confirm_title">すべての帯域をリセットしますか？</string>
-    <string name="reset_confirm_body">すべての帯域が0 dBに戻ります。直後なら元に戻せます。</string>
     <string name="cancel">キャンセル</string>
-    <string name="do_reset">リセットする</string>
+    <string name="lock_controls">誤操作ロック</string>
+
+    <string name="eq_on">EQ</string>
+    <string name="eq_summary">フィルター %1$d 個 · プリアンプ %2$s dB</string>
+    <string name="eq_profile_empty_title">まだEQが読み込まれていません</string>
+    <string name="eq_demo_note">プレビューのみ：カーブは計算されますが、まだ音は変わりません。</string>
+
+    <string name="eq_import_title">取り込み</string>
+    <string name="eq_import_hint">Squiglink、PEQdb、AutoEqのプロファイルに対応しています（Equalizer APO形式のテキスト）。</string>
+    <string name="eq_import_paste">貼り付けて取り込む</string>
+    <string name="eq_import_file">ファイルを開く</string>
+    <string name="eq_import_dialog_title">EQのテキストを貼り付け</string>
+    <string name="eq_import_dialog_hint">例：Filter 1: ON PK Fc 105 Hz Gain 2.8 dB Q 0.70</string>
+    <string name="eq_import_paste_clip">クリップボードから貼り付け</string>
+    <string name="eq_import_do">取り込む</string>
+    <string name="eq_import_ok">%1$d 個のフィルターを取り込みました</string>
+    <string name="eq_import_ok_skipped">%1$d 個のフィルターを取り込みました（非対応の %2$d 行は除外）</string>
+    <string name="eq_import_fail">フィルターが見つかりません。テキストの形式を確認してください。</string>
+    <string name="eq_file_fail">ファイルを読み込めませんでした</string>
+
+    <string name="eq_manual_title">手動で調整</string>
+    <string name="eq_filters_count">フィルター %1$d 個</string>
+    <string name="expand">開く</string>
+    <string name="collapse">閉じる</string>
+    <string name="eq_preamp">プリアンプ</string>
+    <string name="eq_add_filter">フィルターを追加</string>
+    <string name="eq_clear_all">すべて削除</string>
+    <string name="eq_edit">編集</string>
+    <string name="eq_save">保存</string>
+    <string name="eq_delete_filter">このフィルターを削除</string>
+    <string name="eq_filter_deleted">フィルターを削除しました</string>
+    <string name="eq_cleared">すべてのフィルターを削除しました</string>
+    <string name="eq_clear_confirm_title">すべてのフィルターを削除しますか？</string>
+    <string name="eq_clear_confirm_body">直後なら元に戻せます。</string>
+    <string name="eq_filter_peak">ピーク</string>
+    <string name="eq_filter_low_shelf">ローシェルフ</string>
+    <string name="eq_filter_high_shelf">ハイシェルフ</string>
+    <string name="eq_field_freq">周波数 (Hz)</string>
+    <string name="eq_field_gain">ゲイン (dB)</string>
+    <string name="eq_field_q">Q値</string>
+
+    <string name="effects_note">エフェクトは次の段階でここに追加します。以下は予定しているカテゴリーです。</string>
+    <string name="coming_soon">準備中</string>
+    <string name="cat_basics">基本</string>
+    <string name="cat_dynamics">ダイナミクス</string>
+    <string name="cat_eq">イコライザ</string>
+    <string name="cat_delay">ディレイ</string>
+    <string name="cat_reverb">リバーブ</string>
+    <string name="cat_modulation">モジュレーション</string>
+    <string name="cat_saturation">サチュレーション</string>
+    <string name="cat_spatial">空間・ステレオ</string>
+    <string name="cat_resonator">レゾネーター</string>
+    <string name="cat_restoration">修復</string>
+    <string name="cat_lofi">ローファイ</string>
+    <string name="cat_analyzer">アナライザー</string>
+    <string name="cat_control">制御</string>
+    <string name="cat_others">その他</string>
 
     <string name="theme_base">ベース</string>
     <string name="base_white">ホワイト</string>
     <string name="base_black">ブラック</string>
     <string name="accent_color">アクセントカラー</string>
-    <string name="preview">プレビュー</string>
+    <string name="settings_language">言語</string>
     <string name="language_note">表示言語は端末の言語設定に自動で合わせます。Android 13以降は、システム設定でアプリごとに変更することもできます。</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="about_version">バージョン %1$s</string>
 
     <string name="color_blue">ブルー</string>
     <string name="color_teal">ティール</string>
