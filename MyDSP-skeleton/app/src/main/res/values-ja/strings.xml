@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyDSP</string>
+
+    <string name="tab_eq">イコライザ</string>
+    <string name="tab_design">デザイン</string>
+
+    <string name="demo_notice">デモ表示です。まだ音には効きません。画面の配置と色を確認するためのものです。</string>
+    <string name="lock_controls">誤操作ロック</string>
+    <string name="lock_hint">オンの間は何も変更できません</string>
+    <string name="bypass">エフェクトを一時的にオフ</string>
+
+    <string name="presets">プリセット</string>
+    <string name="preset_flat">フラット</string>
+    <string name="preset_bass">低音を強く</string>
+    <string name="preset_vocal">ボーカルを強く</string>
+    <string name="applied_preset">「%1$s」を適用しました</string>
+
+    <string name="undo">元に戻す</string>
+    <string name="reset">リセット</string>
+    <string name="reset_done">フラットに戻しました</string>
+    <string name="reset_confirm_title">すべての帯域をリセットしますか？</string>
+    <string name="reset_confirm_body">すべての帯域が0 dBに戻ります。直後なら元に戻せます。</string>
+    <string name="cancel">キャンセル</string>
+    <string name="do_reset">リセットする</string>
+
+    <string name="theme_base">ベース</string>
+    <string name="base_white">ホワイト</string>
+    <string name="base_black">ブラック</string>
+    <string name="accent_color">アクセントカラー</string>
+    <string name="preview">プレビュー</string>
+    <string name="language_note">表示言語は端末の言語設定に自動で合わせます。Android 13以降は、システム設定でアプリごとに変更することもできます。</string>
+
+    <string name="color_blue">ブルー</string>
+    <string name="color_teal">ティール</string>
+    <string name="color_green">グリーン</string>
+    <string name="color_orange">オレンジ</string>
+    <string name="color_red">レッド</string>
+    <string name="color_pink">ピンク</string>
+    <string name="color_purple">パープル</string>
+    <string name="color_graphite">グラファイト</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyDSP</string>
+
+    <string name="tab_eq">Equalizer</string>
+    <string name="tab_design">Design</string>
+
+    <string name="demo_notice">Demo only: no audio effect yet. This screen is for checking layout and colors.</string>
+    <string name="lock_controls">Lock controls</string>
+    <string name="lock_hint">Nothing can be changed while this is on</string>
+    <string name="bypass">Turn effect off temporarily</string>
+
+    <string name="presets">Presets</string>
+    <string name="preset_flat">Flat</string>
+    <string name="preset_bass">Bass boost</string>
+    <string name="preset_vocal">Vocal boost</string>
+    <string name="applied_preset">Applied “%1$s”</string>
+
+    <string name="undo">Undo</string>
+    <string name="reset">Reset</string>
+    <string name="reset_done">Reset to flat</string>
+    <string name="reset_confirm_title">Reset all bands?</string>
+    <string name="reset_confirm_body">Every band returns to 0 dB. You can undo right after.</string>
+    <string name="cancel">Cancel</string>
+    <string name="do_reset">Reset</string>
+
+    <string name="theme_base">Base</string>
+    <string name="base_white">White</string>
+    <string name="base_black">Black</string>
+    <string name="accent_color">Accent color</string>
+    <string name="preview">Preview</string>
+    <string name="language_note">The app language follows your device language. On Android 13 or later you can also set it per app in system settings.</string>
+
+    <string name="color_blue">Blue</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_green">Green</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_red">Red</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_graphite">Graphite</string>
+</resources>
